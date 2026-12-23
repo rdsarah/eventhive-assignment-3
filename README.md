@@ -193,20 +193,6 @@ Finally, the results are sorted by revenue in descending order. If two events ha
 
 ---
 
-## Viva Video
-
-**Viva Video Link:** https://drive.google.com/file/d/1B9W-gTeXESUEkhOXlEOZICTFuHL5SDRv/view?usp=drive_link
-
-The video contains answers to all four required viva questions:
-
-1. Primary Keys
-2. Foreign Keys
-3. WHERE vs HAVING
-4. INNER JOIN vs LEFT JOIN
-
-Each answer is recorded with the camera on and follows the required 2–4 minute time limit.
-
----
 
 ## Conclusion
 
