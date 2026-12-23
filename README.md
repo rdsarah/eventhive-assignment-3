@@ -195,7 +195,7 @@ Finally, the results are sorted by revenue in descending order. If two events ha
 
 ## Viva Video
 
-**Viva Video Link:** [Insert your public Google Drive or YouTube link here]
+**Viva Video Link:** https://drive.google.com/file/d/1B9W-gTeXESUEkhOXlEOZICTFuHL5SDRv/view?usp=drive_link
 
 The video contains answers to all four required viva questions:
 
